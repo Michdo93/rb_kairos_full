@@ -1,0 +1,4 @@
+<?xml version="1.0"?>
+<launch>
+    <node name="start_laserscan_multi_merger_kairos" pkg="ira_laser_tools" type="start_rbkairos_laser_merger.sh" />
+</launch>
