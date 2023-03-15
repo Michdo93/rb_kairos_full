@@ -10,7 +10,8 @@ function ros_env_setup {
     echo -e "$BLUETEXT\nSetting up ROS env"
     set +x
     source /opt/ros/noetic/setup.bash
-    source /home/user/simulation_ws/devel/setup.bash
+    #source /home/user/simulation_ws/devel/setup.bash
+    source /home/simulations/public_sim_ws/devel/setup.bash
     set -x
     echo -e "$BLUETEXT\nSetting up ROS env DONE"
     echo -e "\n$WHITETEXT"
