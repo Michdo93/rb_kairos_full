@@ -59,11 +59,12 @@
     <!-- Schunk EGH -->
     <xacro:egh_gripper prefix="$(arg prefix)egh_gripper" parent="$(arg prefix)arm_tool0">
       <origin xyz="0.0 0.0 0.0" rpy="0 -${pi/2} 0"/>
+      <!--<origin xyz="0.5 0.5 0.5" rpy="0 -${pi/2} 0"/>-->
     </xacro:egh_gripper>
 
     <!-- Intel Realsense -->
     <xacro:sensor_r430 prefix="$(arg prefix)wrist_rgbd" parent="$(arg prefix)arm_tool0" prefix_topic="wrist_rgbd">
-      <origin xyz="-0.075 0.0 0.065" rpy="0 ${-pi/2} 0"/>
+      <origin xyz="-0.075 0.0 0.065" rpy="0 0 0"/>
     </xacro:sensor_r430>
 
     <!-- Gazebo ros control pluggins -->
