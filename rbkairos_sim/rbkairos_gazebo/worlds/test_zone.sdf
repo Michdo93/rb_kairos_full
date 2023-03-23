@@ -30,7 +30,7 @@
       <name>table2</name>
       <pose>-3 5 0 0 0 1.57</pose>
     </include>
-    <include>
+    <!--<include>
       <uri>model://demo_cube</uri>
       <pose>3.8 3.15 0.83 0 0 0</pose>
     </include>
@@ -38,7 +38,7 @@
       <uri>model://construction_barrel</uri>
       <name>barrel_2</name>
       <pose>30 0 0 0 0 0</pose>
-    </include>
+    </include>-->
     
   </world>
 </sdf>
