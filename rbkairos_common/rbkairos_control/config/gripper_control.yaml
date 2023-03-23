@@ -3,7 +3,7 @@
 gripper_controller:
   type: position_controllers/GripperActionController
   joint: robot_egh_gripper_finger_left_joint  
-  goal_tolerance: 0.005
+  goal_tolerance: 0.002
   stalled_velocity_threshold: 0.01
   stall_timeout: 5.0
 
